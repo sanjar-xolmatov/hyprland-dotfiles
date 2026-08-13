@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived - no longer maintained.**
+>
+> I started to use Omarchy, and I recommend it to you, too
+>
+
 # My Simple Hyprland dotfiles
 
 ## **Preview**
